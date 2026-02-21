@@ -1,0 +1,5 @@
+{
+  "name": "MonoDAW",
+  "description": "A minimal, monospace audio workstation with sequencer and synthesizers.",
+  "requestFramePermissions": []
+}
